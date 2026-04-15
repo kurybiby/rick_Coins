@@ -1,0 +1,38 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "rickcoins",
+          "appId": "1:251529936450:android:7cec5aa10b0199627cf7db",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "rickcoins",
+          "configurations": {
+            "android": "1:251529936450:android:7cec5aa10b0199627cf7db",
+            "ios": "1:251529936450:ios:3d544a101278025b7cf7db",
+            "macos": "1:251529936450:ios:3d544a101278025b7cf7db",
+            "web": "1:251529936450:web:4cf4f0fdee99dea57cf7db"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "database": "(default)",
+    "location": "nam5",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "database": {
+    "rules": "database.rules.json"
+  },
+  "auth": {
+    "providers": {
+      "emailPassword": true
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "251529936450",
+    "project_id": "rickcoins",
+    "storage_bucket": "rickcoins.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:251529936450:android:7cec5aa10b0199627cf7db",
+        "android_client_info": {
+          "package_name": "com.example.rick_coins_ashalet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAM2lwCz_38gLf_EzwLaDTpwXvOgnQS3jw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
